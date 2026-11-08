@@ -56,6 +56,20 @@ class Bigram:
         self.vocab = set(self.uni)
         self.top = self.uni.most_common(1)[0][0]
         self.V = len(self.vocab)
+        # Precompute per-call invariants: they were O(V log V) / O(context) per
+        # predict/logprob call before — hot loops call these per token.
+        self._vocab_sorted = sorted(self.vocab)
+        self._uni_tot = sum(self.uni.values())
+        self._bi_tot = {a: sum(c.values()) for a, c in self.bi.items()}
+        self._argmax = {}
+        smallest = min(self._vocab_sorted)
+        for a, c in self.bi.items():
+            if c:
+                # count desc, sign asc — exactly the canonical tie-break the
+                # old sorted-vocab scan produced
+                self._argmax[a] = sorted(c.items(), key=lambda kv: (-kv[1], kv[0]))[0][0]
+            else:
+                self._argmax[a] = smallest
 
     def predict(self, prefix, pos, length):
         if not prefix:
@@ -63,21 +77,19 @@ class Bigram:
         prev = prefix[-1]
         if prev not in self.bi:
             return self.top
-        tot = sum(self.bi[prev].values())
-        best, bk = None, -1.0
-        for cand in sorted(self.vocab):  # sorted: deterministic tie-break (never set order)
-            p = (self.bi[prev].get(cand, 0) + self.alpha) / (tot + self.alpha * self.V)
-            if p > bk:
-                best, bk = cand, p
-        return best
+        return self._argmax[prev]
 
     def logprob(self, prefix, pos, length, sign, alpha=None):
         a = self.alpha if alpha is None else alpha
-        if not prefix or prefix[-1] not in self.bi:
-            tot = sum(self.uni.values())
-            return math.log2((self.uni.get(sign, 0) + a) / (tot + a * max(len(self.vocab), 1)))
-        tot = sum(self.bi[prefix[-1]].values())
-        return math.log2((self.bi[prefix[-1]].get(sign, 0) + a) / (tot + a * self.V))
+        c = self.bi.get(prefix[-1]) if prefix else None
+        if c is None:
+            return math.log2(
+                (self.uni.get(sign, 0) + a) / (self._uni_tot + a * max(self.V, 1))
+            )
+        prev = prefix[-1]
+        return math.log2(
+            (c.get(sign, 0) + a) / (self._bi_tot[prev] + a * self.V)
+        )
 
 
 class Positional:
@@ -92,15 +104,19 @@ class Positional:
         # canonical tie-break: count desc, sign asc (order-independent, never file order)
         self.top = {s: sorted(c.items(), key=lambda kv: (-kv[1], kv[0]))[0][0]
                     for s, c in self.c.items()}
+        # Precompute the globals logprob() recomputed per call before.
+        self.V = len({t for c in self.c.values() for t in c})
+        self._slot_tot = {s: sum(c.values()) for s, c in self.c.items()}
 
     def predict(self, prefix, pos, length):
         return self.top[slot(pos, length)]
 
     def logprob(self, prefix, pos, length, sign, alpha=1.0):
         s = slot(pos, length)
-        tot = sum(self.c[s].values())
-        V = len({t for c in self.c.values() for t in c})
-        return math.log2((self.c[s].get(sign, 0) + alpha) / (tot + alpha * max(V, 1)))
+        c = self.c.get(s)
+        tot = self._slot_tot.get(s, 0)
+        count = c.get(sign, 0) if c else 0
+        return math.log2((count + alpha) / (tot + alpha * max(self.V, 1)))
 
 
 def accuracy(model, recs):
