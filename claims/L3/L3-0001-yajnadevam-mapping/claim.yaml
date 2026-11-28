@@ -8,6 +8,6 @@ checker: check.py
 baseline_snapshot: baseline_snapshot/prereg.json
 generator: how-we-built-it/score_yajnadevam.py
 preregistered_threshold: "Before any test metric was computed: (0) pinned input SHA256s must match; (1) for EACH of splits v1 and v2, strict S-id/site/oriented-sequence alignment must join >=80% of test records, >=99% of joined rows must match exactly, and joined data must contain >=1000 tokens; (2) direct-or-canonical mapping coverage must be >=98% of ALL test tokens in EACH split; (3) a mapped-value bigram (order=2, alpha=0.001, train-only fit, train-only inverse-sign frequencies, deterministic ties) must beat the identity-sign bigram baseline (same alpha) in mapped-value top-1 accuracy on BOTH test splits by >0.01 absolute AND paired-bootstrap 95% CI lower bound >0 (B=2000, seed=260417851, text-length weights; seed amended after invalid first run). Mapping collapse, exact-sign accuracy, and normalized agreement with Yajnadevam's published transliterations are report-only. The published key may have been derived using the full corpus, so even a pass is diagnostic rather than independent proof of decipherment."
-result: "pending preregistered run"
+result: "FAIL / INDETERMINATE — strict alignment joined only 300/814 v1 records (36.9%) and 298/1126 v2 records (26.5%), though every joined sequence matched exactly; mapping coverage passed v1 (98.35%) but failed v2 (97.12% < 98%); mapped-value accuracy was BELOW baseline on v1 by 0.0576 (95% CI [-0.0715, -0.0429]) and v2 by 0.0709 ([-0.0820, -0.0606]); normalized published-transliteration reproduction was 1/299 and 3/297. Checker recomputes the shipped result; L3 is not accepted."
 skeptics: []
-status: draft
+status: under-skeptic-review

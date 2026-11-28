@@ -1,6 +1,7 @@
 # L3-0001 — Yajnadevam published mapping vs held-out splits
 
-**Status:** draft; preregistered before the first scored run.
+**Status:** under skeptic review; preregistered before the first accepted run.
+The result is **FAIL / INDETERMINATE**, not a decipherment verdict.
 
 ## Question
 
@@ -40,9 +41,25 @@ See `baseline_snapshot/prereg.json`. In summary:
 Mapping collapse, exact-sign accuracy, and agreement with Yajnadevam's published
 transliterations are reported but do not gate.
 
+## Result
+
+- **v1:** alignment 36.9% (100% exact among joined); coverage 98.35%;
+  mapped-value accuracy 0.2371 baseline vs 0.1794 candidate; gain -0.0576,
+  95% CI [-0.0715, -0.0429].
+- **v2:** alignment 26.5% (100% exact among joined); coverage 97.12%;
+  mapped-value accuracy 0.2585 baseline vs 0.1876 candidate; gain -0.0709,
+  95% CI [-0.0820, -0.0606].
+
+The alignment gate fails on both splits, so cross-scheme validity is not
+established for most test records. Independently, the mapped-bigram candidate
+underperforms the identity-sign baseline by a wide, bootstrap-negative margin.
+The direct map also rarely reproduces the published transliteration string
+exactly after the preregistered normalization (1/299 and 3/297 rows).
+
 ## Interpretation limit
 
 Yajnadevam's key may have been derived using the full corpus. Therefore a pass
 would show predictive utility of the fixed map, not independent validation of
-the key. A failure would reject this preregistered mapped-bigram use, not every
+the key. This failure rejects the preregistered mapped-bigram use and leaves the
+claim indeterminate at the corpus-alignment level. It does not refute every
 possible reading or every possible use of Sanskrit.
