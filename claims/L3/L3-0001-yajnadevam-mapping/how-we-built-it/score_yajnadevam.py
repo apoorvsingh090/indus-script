@@ -33,7 +33,7 @@ SPLIT_HASHES = {
     },
 }
 ALPHA = 0.001
-BOOT_SEED = 260417850
+BOOT_SEED = 260417851
 BOOT_B = 2000
 
 
@@ -102,10 +102,13 @@ def parse_lipi_text(value):
 
 
 def orient(codes, direction):
+    # The lipi CSV stores text in the opposite orientation convention from the
+    # joyboseroy conversion used by indus-script: lipi R/L must be reversed to
+    # match the repository's corrected order, while lipi L/R is already aligned.
     d = (direction or "").replace(" ", "").upper()
-    if d in {"L/R", "LR", "L-R"}:
-        return list(reversed(codes))
     if d in {"R/L", "RL", "R-L"}:
+        return list(reversed(codes))
+    if d in {"L/R", "LR", "L-R"}:
         return list(codes)
     return None
 

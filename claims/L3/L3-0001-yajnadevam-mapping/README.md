@@ -15,8 +15,9 @@ Indus script is deciphered. It tests the published `xlits.csv` mapping from
 
 1. Verify all pinned SHA256 inputs.
 2. Join test records to `lipi/inscriptions.csv` by `S<n>` id and site.
-3. Apply the same reading-order convention as the repository and require exact
-   sign-sequence agreement. Cross-scheme comparison is invalid if this fails.
+3. Apply the aligned reading-order convention (reverse `lipi` R/L rows, keep
+   L/R rows) and require exact sign-sequence agreement. Cross-scheme comparison
+   is invalid if this fails.
 4. Map each `G<n>` sign to the numeric code in `xlits.csv`, using the direct
    value or the declared canonical fallback. Unmapped signs retain their `G<n>`
    identity and count against coverage.

@@ -14,7 +14,8 @@
   "alignment": {
     "min_join_rate": 0.8,
     "min_exact_sequence_match_rate": 0.99,
-    "min_joined_tokens_per_split": 1000
+    "min_joined_tokens_per_split": 1000,
+    "orientation_rule": "lipi R/L rows are reversed; lipi L/R rows are kept, matching the repository's corrected-order convention"
   },
   "mapping": {
     "min_coverage_per_split": 0.98
@@ -28,7 +29,7 @@
     "min_absolute_gain": 0.01,
     "bootstrap": {
       "B": 2000,
-      "seed": 260417850,
+      "seed": 260417851,
       "ci": 0.95,
       "weighting": "text length"
     },
