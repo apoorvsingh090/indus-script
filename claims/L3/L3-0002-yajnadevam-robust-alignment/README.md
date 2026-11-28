@@ -1,6 +1,6 @@
 # L3-0002 — Yajnadevam mapping with robust alignment
 
-**Status:** under skeptic review; preregistered before the first scored run.
+**Status:** verified negative (2/2 independent skeptic reproductions).
 The result is **FAIL**, specifically for the mapped-bigram use.
 
 ## Why this exists
