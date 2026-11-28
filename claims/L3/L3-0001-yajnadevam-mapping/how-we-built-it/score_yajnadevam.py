@@ -355,7 +355,9 @@ def main():
     parser.add_argument("--output", required=True)
     args = parser.parse_args()
     result = run(args.repo_root, args.yajna_dir)
-    Path(args.output).write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    output = Path(args.output)
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(json.dumps(result, indent=2, ensure_ascii=False))
     return 0 if result["overall_pass"] else 1
 
