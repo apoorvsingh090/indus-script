@@ -1,6 +1,7 @@
 # L3-0002 — Yajnadevam mapping with robust alignment
 
-**Status:** draft; preregistered before the first scored run.
+**Status:** under skeptic review; preregistered before the first scored run.
+The result is **FAIL**, specifically for the mapped-bigram use.
 
 ## Why this exists
 
@@ -32,6 +33,19 @@ alternative notation before retesting the same fixed mapping.
 - mapping coverage at least 98%;
 - mapped-value accuracy gain exceeds 0.01 with bootstrap 95% CI lower bound
   above zero on both splits.
+
+## Result
+
+- **v1:** 754/814 records joined (92.63%); 92.01% ID-supported; zero
+  conflicts; 3,128 joined tokens. Coverage 98.35%. Mapped-value accuracy
+  0.1794 vs baseline 0.2371; gain -0.0576, 95% CI [-0.0710, -0.0430].
+- **v2:** 1,047/1,126 records joined (92.98%); 92.90% ID-supported; zero
+  conflicts; 5,073 joined tokens. Coverage 97.12%. Mapped-value accuracy
+  0.1876 vs baseline 0.2585; gain -0.0709, 95% CI [-0.0818, -0.0598].
+- Published-transliteration exact normalized reproduction was 1/703 and 3/1042.
+
+Alignment is no longer the limiting factor. The fixed mapped-bigram candidate
+underperforms the identity-sign baseline by a wide, bootstrap-negative margin.
 
 ## Interpretation limit
 
