@@ -1,0 +1,51 @@
+{
+  "preregistered": true,
+  "repo_commit": "2845dee",
+  "yajnadevam_repo": "yajnadevam/lipi",
+  "yajnadevam_commit": "fc8813a52e183d19c441631dc26c33a4dccbea39",
+  "inputs": {
+    "corpus.csv": "7258075509684e008aea3d9726417de86a135c1a4325e2e633e0cb98598392c8",
+    "xlits.csv": "9beba97345ded4ccc17aa5a184f29473f24bcac3f8db713b7e6696ad5ce03825",
+    "inscriptions.csv": "b8dcb325a2e2cd3cde12ac12e7a418b0348e45713c9ee28aad81b645d2ac5ee4",
+    "splits/v1/test.jsonl": "1c2637e229fef91359b4f942b3acf772cc98c0057844a33e279e4b43cbc162b9",
+    "splits/v1/train.jsonl": "a3f48438296033f32f117b4398de91dcedd6c2bd2a6a955b9adf6ebb9476ccb2",
+    "splits/v2/test.jsonl": "8afe200b653da9e0863ad53e1d5dad008b6242a3a3ddb347ae28b0e3f91922f4",
+    "splits/v2/train.jsonl": "58a96555ee35b581878e5357d6eae8dcda82650daf80a997aff97d159c544d4a"
+  },
+  "alignment": {
+    "code_normalization": "G<n> -> zero-padded three-digit numeric code",
+    "parser": "strip outer damage markers; split on hyphens; cartesian expansion of slash alternatives; retain three-digit tokens",
+    "orientation": "lipi R/L reversed; lipi L/R kept; both tried only for unknown directions",
+    "hierarchy": ["S-id+site", "CISI+site", "unique site+oriented-sequence"],
+    "min_join_rate": 0.9,
+    "min_id_or_cisi_support_rate": 0.85,
+    "max_conflict_rate": 0.01,
+    "min_joined_tokens_per_split": 2500,
+    "required_exact_sequence_match_rate": 1.0
+  },
+  "mapping": {
+    "min_coverage_per_split": 0.98
+  },
+  "prediction": {
+    "model": "mapped-value bigram",
+    "order": 2,
+    "alpha": 0.001,
+    "baseline": "identity-sign bigram, alpha=0.001",
+    "metric": "mapped-value top-1 accuracy over all positions",
+    "min_absolute_gain": 0.01,
+    "bootstrap": {
+      "B": 2000,
+      "seed": 260417852,
+      "ci": 0.95,
+      "weighting": "text length"
+    },
+    "must_pass_on": ["v1", "v2"]
+  },
+  "report_only": [
+    "mapping collapse rate",
+    "exact-sign accuracy",
+    "normalized agreement with published Yajnadevam transliterations",
+    "alignment strategy counts and inferred-orientation counts"
+  ],
+  "interpretation": "A pass is diagnostic only: the published key may have been derived on the full corpus and is not an independent held-out key."
+}
