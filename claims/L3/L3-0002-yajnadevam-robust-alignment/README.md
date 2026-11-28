@@ -47,6 +47,13 @@ alternative notation before retesting the same fixed mapping.
 Alignment is no longer the limiting factor. The fixed mapped-bigram candidate
 underperforms the identity-sign baseline by a wide, bootstrap-negative margin.
 
+## Pipeline audit
+
+See [`PIPELINE_AUDIT.md`](PIPELINE_AUDIT.md). The direct/fallback map is not the
+full UI transliterator, and the curated `sanskrit` field is generated separately.
+The exact-normalized reproduction number is therefore descriptive only, not a
+valid pipeline-fidelity gate.
+
 ## Interpretation limit
 
 The published key may be corpus-derived. A pass would therefore be diagnostic,
