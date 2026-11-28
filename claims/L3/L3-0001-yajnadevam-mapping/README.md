@@ -1,6 +1,6 @@
 # L3-0001 — Yajnadevam published mapping vs held-out splits
 
-**Status:** under skeptic review; preregistered before the first accepted run.
+**Status:** verified negative (2/2 clean independent skeptic reproductions).
 The corrected result is **FAIL** for the mapped-bigram use, not a decipherment
 verdict.
 
