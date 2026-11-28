@@ -1,0 +1,44 @@
+{
+  "preregistered": true,
+  "repo_commit": "e09f153d48687698be332714cb9247714f2298d9",
+  "yajnadevam_repo": "yajnadevam/lipi",
+  "yajnadevam_commit": "fc8813a52e183d19c441631dc26c33a4dccbea39",
+  "inputs": {
+    "xlits.csv": "9beba97345ded4ccc17aa5a184f29473f24bcac3f8db713b7e6696ad5ce03825",
+    "inscriptions.csv": "b8dcb325a2e2cd3cde12ac12e7a418b0348e45713c9ee28aad81b645d2ac5ee4",
+    "splits/v1/test.jsonl": "1c2637e229fef91359b4f942b3acf772cc98c0057844a33e279e4b43cbc162b9",
+    "splits/v1/train.jsonl": "a3f48438296033f32f117b4398de91dcedd6c2bd2a6a955b9adf6ebb9476ccb2",
+    "splits/v2/test.jsonl": "8afe200b653da9e0863ad53e1d5dad008b6242a3a3ddb347ae28b0e3f91922f4",
+    "splits/v2/train.jsonl": "58a96555ee35b581878e5357d6eae8dcda82650daf80a997aff97d159c544d4a"
+  },
+  "alignment": {
+    "min_join_rate": 0.8,
+    "min_exact_sequence_match_rate": 0.99,
+    "min_joined_tokens_per_split": 1000,
+    "orientation_rule": "lipi R/L rows are reversed; lipi L/R rows are kept, matching the repository's corrected-order convention"
+  },
+  "mapping": {
+    "min_coverage_per_split": 0.98
+  },
+  "prediction": {
+    "model": "mapped-value bigram",
+    "order": 2,
+    "alpha": 0.001,
+    "baseline": "identity-sign bigram, alpha=0.001",
+    "metric": "mapped-value top-1 accuracy over all positions",
+    "min_absolute_gain": 0.01,
+    "bootstrap": {
+      "B": 2000,
+      "seed": 260417851,
+      "ci": 0.95,
+      "weighting": "text length"
+    },
+    "must_pass_on": ["v1", "v2"]
+  },
+  "report_only": [
+    "mapping collapse rate",
+    "exact-sign accuracy",
+    "normalized agreement with published Yajnadevam transliterations"
+  ],
+  "interpretation": "A pass is diagnostic only: the published key may have been derived on the full corpus and is not an independent held-out key."
+}
