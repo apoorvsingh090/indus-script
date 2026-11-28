@@ -1,0 +1,2199 @@
+{
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "note": "Perl and Bash unavailable; this is a Python port, not an original-script execution.",
+    "official_zip_attempt": "Python TLS verification failed (expired certificate); unverified request then HTTP 500; curl HEAD HTTP 403."
+  },
+  "corpus": {
+    "blocks": 32,
+    "rows": 83,
+    "rows_with_cisi_not_dot": 54,
+    "rows_with_inscription_not_dot": 26,
+    "rows_with_both_identifiers_not_dot": 26,
+    "unique_cisi_values": [
+      "Allahdino",
+      "B-19",
+      "B-8",
+      "C-15A",
+      "C-51",
+      "C-80",
+      "Dholavira",
+      "H-1085",
+      "H-150",
+      "H-1520",
+      "H-1533",
+      "H-1545",
+      "H-1862",
+      "H-1892",
+      "H-1903",
+      "H-1919",
+      "H-1942",
+      "H-210",
+      "H-2244B",
+      "H-2585",
+      "H-292A",
+      "H-300B",
+      "H-346",
+      "H-550",
+      "H-59A",
+      "H-763B",
+      "H-786",
+      "Harappa",
+      "L-106",
+      "L-145",
+      "M-1118A",
+      "M-1137",
+      "M-1206",
+      "M-1569",
+      "M-1637",
+      "M-1658",
+      "M-176",
+      "M-1824",
+      "M-191",
+      "M-1928",
+      "M-2069",
+      "M-330",
+      "M-403",
+      "M-480",
+      "M-511",
+      "M-686",
+      "M-879(L2R)",
+      "M-87A",
+      "M-928A",
+      "M-95",
+      "M-955",
+      "Nuhato"
+    ],
+    "rows_per_block": {
+      "001-an-cup:": 2,
+      "002-a-stick:": 1,
+      "003-d-bow: ": 4,
+      "004-a-man:": 2,
+      "005-i-grain:": 3,
+      "006-d-bow:": 2,
+      "007-t-warrior:": 4,
+      "008-s-seed:": 3,
+      "009-n-stalk:": 2,
+      "010-ii-long-i:": 1,
+      "011-j-rain:": 3,
+      "012-r-chariot:": 3,
+      "013-r-ratharvi:": 3,
+      "014-c-four:": 4,
+      "015-a-horn:": 3,
+      "016-m-fish:": 3,
+      "017-v-two:": 2,
+      "018-r-chariotwheel:": 2,
+      "019-b-betelleaf:": 2,
+      "020-y-grainmerchant:": 3,
+      "021-a-hornedman:": 2,
+      "022-n-arrow:": 2,
+      "023-as-spider:": 4,
+      "024-ama-fishroof:": 3,
+      "025-n-reed:": 3,
+      "026-n-boat:": 3,
+      "027-t-rake:": 2,
+      "028-s-ladder:": 3,
+      "029-k-dice:": 2,
+      "030-a-curve:": 3,
+      "031-a-curvebold:": 2,
+      "032-a-curvedouble:": 2
+    }
+  },
+  "dictionary": {
+    "committed_file_sha256": {
+      "README.md": "de9936b85fb72087c0f0cf462fc732f1148e57d9e279a8f77295af15cdc6e81f",
+      "scripts/prove.pl": "d65c1f2b77d6a9b453274a2ce79c69dd87b0e1f8f7d02437950ce95ef826443d",
+      "scripts/prove.sh": "88ea52ee1276c8616f4be1bd7d27f483e57802f75221ed12e6159908c874d766",
+      "data/testcorpus.txt": "896cb303dea81ec159b7d3b6062fe74bd6b96c334200b3ffb8fba41957420641",
+      "data/aux.txt": "64cdc64b89c340b56f68e3c87dfe5cc8e0c2b3a10307c9061bb4f2032e0d0b24"
+    },
+    "proxy_source": "https://raw.githubusercontent.com/sanskrit-lexicon/csl-orig/main/v02/mw/mw.txt",
+    "proxy_source_bytes": 50163993,
+    "proxy_source_sha256": "e4641dc4384de459408368a9b34b2a13c90a19b0ecd4671f92c055b7578d0129",
+    "proxy_extraction": {
+      "source_blocks": 286525,
+      "blocks_with_k1": 286525,
+      "blocks_without_ls_excluded": 60957,
+      "blocks_accepted": 185606,
+      "L_marked_blocks_excluded": 39962,
+      "raw_key_occurrences": 185606,
+      "unique_raw_keys": 133683
+    },
+    "normalized_mwall_unique": 131661,
+    "aux_words": 36,
+    "aux_normalized_unique": 36,
+    "aux_overlap_with_mwall": 4,
+    "aux_not_in_mwall": [
+      "aan",
+      "aananan",
+      "adiina",
+      "ajara",
+      "ajaya",
+      "amaani",
+      "aman",
+      "amasi",
+      "amaya",
+      "anaana",
+      "anan",
+      "ananan",
+      "ananii",
+      "anca",
+      "antara",
+      "anyata",
+      "arava",
+      "asnan",
+      "banavii",
+      "caman",
+      "canai",
+      "danii",
+      "jaja",
+      "maani",
+      "masana",
+      "raviisa",
+      "ravitaan",
+      "rnii",
+      "samanii",
+      "taan",
+      "virana",
+      "yamanii"
+    ],
+    "final_dictionary_unique": 131693
+  },
+  "baseline": {
+    "stats": {
+      "rows": 83,
+      "zero_match_rows": 1,
+      "blocks": 32,
+      "final_singletons": 31,
+      "final_multi": 1,
+      "final_zero": 0,
+      "max_final_options": 2
+    },
+    "results": [
+      {
+        "label": "001-an-cup:",
+        "option_count": 1,
+        "options": [
+          "an"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 2,
+          "line": 3,
+          "cisi": "H-210",
+          "inscr": "1-1",
+          "regex_original": "(.+)\\1",
+          "regex_effective": "(an)\\1",
+          "prior_count": 1,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "anan"
+          ],
+          "captures": [
+            "an"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "002-a-stick:",
+        "option_count": 1,
+        "options": [
+          "a"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 1,
+          "line": 5,
+          "cisi": "Harappa",
+          "inscr": "2-1-1-1",
+          "regex_original": "(.+)ananan",
+          "regex_effective": "(.+)ananan",
+          "prior_count": 0,
+          "substituted_prior_options": false,
+          "match_count": 1,
+          "first_10_matches": [
+            "aananan"
+          ],
+          "captures": [
+            "a"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "003-d-bow: ",
+        "option_count": 2,
+        "options": [
+          "an",
+          "da"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 4,
+          "line": 10,
+          "cisi": "H-1545",
+          "inscr": "3-3-2",
+          "regex_original": "(..?)\\1a",
+          "regex_effective": "(a|an|as|d|da|k|vr)\\1a",
+          "prior_count": 7,
+          "substituted_prior_options": true,
+          "match_count": 2,
+          "first_10_matches": [
+            "anana",
+            "dadaa"
+          ],
+          "captures": [
+            "an",
+            "da"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "004-a-man:",
+        "option_count": 1,
+        "options": [
+          "a"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 2,
+          "line": 13,
+          "cisi": "H-346",
+          "inscr": "4-1",
+          "regex_original": "(.+)an",
+          "regex_effective": "(a|i|u)an",
+          "prior_count": 3,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "aan"
+          ],
+          "captures": [
+            "a"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "005-i-grain:",
+        "option_count": 1,
+        "options": [
+          "ii"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 3,
+          "line": 17,
+          "cisi": "H-1892",
+          "inscr": "1-1-5",
+          "regex_original": "anan(.+)",
+          "regex_effective": "anan(aana|ga|i|ii|man|van|yu)",
+          "prior_count": 7,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "ananii"
+          ],
+          "captures": [
+            "ii"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "006-d-bow:",
+        "option_count": 1,
+        "options": [
+          "d"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 2,
+          "line": 20,
+          "cisi": "Dholavira",
+          "inscr": "6-1-5",
+          "regex_original": "(.)anii",
+          "regex_effective": "(d|h|r)anii",
+          "prior_count": 3,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "danii"
+          ],
+          "captures": [
+            "d"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "007-t-warrior:",
+        "option_count": 1,
+        "options": [
+          "ta"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 4,
+          "line": 25,
+          "cisi": "M-879(L2R)",
+          "inscr": "1-5-4-7",
+          "regex_original": "anya(.+)",
+          "regex_effective": "anya(da|ta)",
+          "prior_count": 2,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "anyata"
+          ],
+          "captures": [
+            "ta"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "008-s-seed:",
+        "option_count": 1,
+        "options": [
+          "s"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 3,
+          "line": 29,
+          "cisi": "B-19",
+          "inscr": ".",
+          "regex_original": "(.)am",
+          "regex_effective": "(p|s)am",
+          "prior_count": 2,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "sam"
+          ],
+          "captures": [
+            "s"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "009-n-stalk:",
+        "option_count": 1,
+        "options": [
+          "n"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 2,
+          "line": 33,
+          "cisi": ".",
+          "inscr": ".",
+          "regex_original": "aa(.)a",
+          "regex_effective": "aa(n)a",
+          "prior_count": 1,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "aana"
+          ],
+          "captures": [
+            "n"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "010-ii-long-i:",
+        "option_count": 1,
+        "options": [
+          "ii"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 1,
+          "line": 35,
+          "cisi": "M-1824",
+          "inscr": "1-1-5-5",
+          "regex_original": "anan((.+)\\2)",
+          "regex_effective": "anan((.+)\\2)",
+          "prior_count": 0,
+          "substituted_prior_options": false,
+          "match_count": 1,
+          "first_10_matches": [
+            "ananii"
+          ],
+          "captures": [
+            "ii"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "011-j-rain:",
+        "option_count": 1,
+        "options": [
+          "ja"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 3,
+          "line": 39,
+          "cisi": "H-1862",
+          "inscr": "4-4-9-11-1",
+          "regex_original": "aan(.+)na",
+          "regex_effective": "aan(da|ja)na",
+          "prior_count": 2,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "aanjana"
+          ],
+          "captures": [
+            "ja"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "012-r-chariot:",
+        "option_count": 1,
+        "options": [
+          "r"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 3,
+          "line": 43,
+          "cisi": ".",
+          "inscr": ".",
+          "regex_original": "(.)nii",
+          "regex_effective": "(l|r)nii",
+          "prior_count": 2,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "rnii"
+          ],
+          "captures": [
+            "r"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "013-r-ratharvi:",
+        "option_count": 1,
+        "options": [
+          "ra"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 3,
+          "line": 47,
+          "cisi": ".",
+          "inscr": ".",
+          "regex_original": "ii(.+)",
+          "regex_effective": "ii(a|ala|ara|ayu|ga|gana|ja|ka|kaara|laa|ni|paa|ra|raa|taala|tu|vaa|vana|ya|yaa)",
+          "prior_count": 20,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "iira"
+          ],
+          "captures": [
+            "ra"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "014-c-four:",
+        "option_count": 1,
+        "options": [
+          "ca"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 4,
+          "line": 52,
+          "cisi": "M-480",
+          "inscr": "14-1-2-4-2-5",
+          "regex_original": "(.+)nai",
+          "regex_effective": "(ab|anta|a|cak|ca|ha|kumaa|mant|pa|raast|saa|sva|tand|t|tu|vaa|vad)nai",
+          "prior_count": 17,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "canai"
+          ],
+          "captures": [
+            "ca"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "015-a-horn:",
+        "option_count": 1,
+        "options": [
+          "a"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 3,
+          "line": 56,
+          "cisi": ".",
+          "inscr": ".",
+          "regex_original": "(.+)rani",
+          "regex_effective": "(a|go|vi)rani",
+          "prior_count": 3,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "arani"
+          ],
+          "captures": [
+            "a"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "016-m-fish:",
+        "option_count": 1,
+        "options": [
+          "ma"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 3,
+          "line": 60,
+          "cisi": ".",
+          "inscr": ".",
+          "regex_original": "(.+)sana",
+          "regex_effective": "(ksa|ma)sana",
+          "prior_count": 2,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "masana"
+          ],
+          "captures": [
+            "ma"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "017-v-two:",
+        "option_count": 1,
+        "options": [
+          "va"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 2,
+          "line": 63,
+          "cisi": "H-292A",
+          "inscr": "17-12",
+          "regex_original": "ra(.+)",
+          "regex_effective": "ra(us|va)",
+          "prior_count": 2,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "rava"
+          ],
+          "captures": [
+            "va"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "018-r-chariotwheel:",
+        "option_count": 1,
+        "options": [
+          "r"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 2,
+          "line": 66,
+          "cisi": ".",
+          "inscr": ".",
+          "regex_original": "(.)aja",
+          "regex_effective": "(r|s)aja",
+          "prior_count": 2,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "raja"
+          ],
+          "captures": [
+            "r"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "019-b-betelleaf:",
+        "option_count": 1,
+        "options": [
+          "b"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 2,
+          "line": 69,
+          "cisi": "M-95",
+          "inscr": "19-1-4-17",
+          "regex_original": "(.)aanavii",
+          "regex_effective": "(b)aanavii",
+          "prior_count": 1,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "baanavii"
+          ],
+          "captures": [
+            "b"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "020-y-grainmerchant:",
+        "option_count": 1,
+        "options": [
+          "ya"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 3,
+          "line": 73,
+          "cisi": ".",
+          "inscr": ".",
+          "regex_original": "maa(.+)",
+          "regex_effective": "maa(a|ada|ya)",
+          "prior_count": 3,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "maaya"
+          ],
+          "captures": [
+            "ya"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "021-a-hornedman:",
+        "option_count": 1,
+        "options": [
+          "a"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 2,
+          "line": 76,
+          "cisi": ".",
+          "inscr": ".",
+          "regex_original": "a(.)na",
+          "regex_effective": "a(a)na",
+          "prior_count": 1,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "aana"
+          ],
+          "captures": [
+            "a"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "022-n-arrow:",
+        "option_count": 1,
+        "options": [
+          "n"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 2,
+          "line": 79,
+          "cisi": "M-403",
+          "inscr": ".",
+          "regex_original": "a(.)tara",
+          "regex_effective": "a(k|n|r|s)tara",
+          "prior_count": 4,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "antara"
+          ],
+          "captures": [
+            "n"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "023-as-spider:",
+        "option_count": 1,
+        "options": [
+          "as"
+        ],
+        "zero_match_rows": [
+          1
+        ],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 4,
+          "line": 84,
+          "cisi": "L-106",
+          "inscr": "23",
+          "regex_original": "(..)a",
+          "regex_effective": "(as|te)a",
+          "prior_count": 2,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "asa"
+          ],
+          "captures": [
+            "as"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "024-ama-fishroof:",
+        "option_count": 1,
+        "options": [
+          "ama"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 3,
+          "line": 88,
+          "cisi": "Allahdino",
+          "inscr": "1-24",
+          "regex_original": "(.+)",
+          "regex_effective": "(ama|nitva|nja)",
+          "prior_count": 3,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "ama"
+          ],
+          "captures": [
+            "ama"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "025-n-reed:",
+        "option_count": 1,
+        "options": [
+          "na"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 3,
+          "line": 92,
+          "cisi": "H-59A",
+          "inscr": ".",
+          "regex_original": "as(.+)n",
+          "regex_effective": "as(daa|na)n",
+          "prior_count": 2,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "asnan"
+          ],
+          "captures": [
+            "na"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "026-n-boat:",
+        "option_count": 1,
+        "options": [
+          "n"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 3,
+          "line": 96,
+          "cisi": "Harappa",
+          "inscr": ".",
+          "regex_original": "a(.+)ca",
+          "regex_effective": "a(n|r)ca",
+          "prior_count": 2,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "anca"
+          ],
+          "captures": [
+            "n"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "027-t-rake:",
+        "option_count": 1,
+        "options": [
+          "t"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 2,
+          "line": 99,
+          "cisi": "L-145",
+          "inscr": ".",
+          "regex_original": "asva(.)ara",
+          "regex_effective": "asva(a|j|o|s|t)ara",
+          "prior_count": 5,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "asvatara"
+          ],
+          "captures": [
+            "t"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "028-s-ladder:",
+        "option_count": 1,
+        "options": [
+          "sa"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 3,
+          "line": 103,
+          "cisi": "H-2585",
+          "inscr": ".",
+          "regex_original": "(..?)ni",
+          "regex_effective": "(a|an|as|da|hu|sa|ti|u)ni",
+          "prior_count": 8,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "sani"
+          ],
+          "captures": [
+            "sa"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "029-k-dice:",
+        "option_count": 1,
+        "options": [
+          "ka"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 2,
+          "line": 106,
+          "cisi": "M-176",
+          "inscr": ".",
+          "regex_original": "(..?)m",
+          "regex_effective": "(ka|t)m",
+          "prior_count": 2,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "kam"
+          ],
+          "captures": [
+            "ka"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "030-a-curve:",
+        "option_count": 1,
+        "options": [
+          "aa"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 3,
+          "line": 110,
+          "cisi": "Nuhato",
+          "inscr": ".",
+          "regex_original": "s(.)na",
+          "regex_effective": "s(aa|ra)na",
+          "prior_count": 2,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "saana"
+          ],
+          "captures": [
+            "aa"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "031-a-curvebold:",
+        "option_count": 1,
+        "options": [
+          "a"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 2,
+          "line": 113,
+          "cisi": "H-1903",
+          "inscr": ".",
+          "regex_original": "am(..)n",
+          "regex_effective": "am(O|aa|a|an|ar|e|ii|i|is|lo|o|ro|tO|ta|te|ug|uj|um|u|un|us|uu|va|ye|yo)n",
+          "prior_count": 25,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "aman"
+          ],
+          "captures": [
+            "a"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "032-a-curvedouble:",
+        "option_count": 1,
+        "options": [
+          "a"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 2,
+          "line": 116,
+          "cisi": "M-1137",
+          "inscr": ".",
+          "regex_original": "rav(.+)na",
+          "regex_effective": "rav(aa|a|astra|i|para|ta|vi|ya)na",
+          "prior_count": 8,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "ravana"
+          ],
+          "captures": [
+            "a"
+          ],
+          "reset_after_dead_end": false
+        }
+      }
+    ]
+  },
+  "no_aux_ablation": {
+    "stats": {
+      "zero_match_rows": 19,
+      "rows": 83,
+      "dead_end_resets": 14,
+      "blocks": 32,
+      "final_singletons": 14,
+      "final_multi": 2,
+      "final_zero": 16,
+      "max_final_options": 112
+    },
+    "changed_blocks": [
+      "001-an-cup:",
+      "002-a-stick:",
+      "003-d-bow: ",
+      "004-a-man:",
+      "005-i-grain:",
+      "006-d-bow:",
+      "007-t-warrior:",
+      "010-ii-long-i:",
+      "011-j-rain:",
+      "012-r-chariot:",
+      "014-c-four:",
+      "015-a-horn:",
+      "016-m-fish:",
+      "019-b-betelleaf:",
+      "020-y-grainmerchant:",
+      "022-n-arrow:",
+      "025-n-reed:",
+      "026-n-boat:",
+      "031-a-curvebold:"
+    ],
+    "results": [
+      {
+        "label": "001-an-cup:",
+        "option_count": 112,
+        "options": [
+          "a",
+          "aas",
+          "acyut",
+          "adama",
+          "agra",
+          "ahar",
+          "aksara",
+          "alpa",
+          "anka",
+          "anyatara",
+          "arda",
+          "arta",
+          "as",
+          "atikraanta",
+          "avada",
+          "avara",
+          "biiru",
+          "biita",
+          "buda",
+          "buu",
+          "buusana",
+          "cakita",
+          "cata",
+          "dOhitra",
+          "da",
+          "dama",
+          "daraa",
+          "darsan",
+          "deva",
+          "di",
+          "dii",
+          "diina",
+          "diiraa",
+          "divyaa",
+          "drsyaa",
+          "duHka",
+          "dur",
+          "gana",
+          "gila",
+          "gola",
+          "haa",
+          "hii",
+          "hitaa",
+          "hita",
+          "hu",
+          "iti",
+          "kaama",
+          "kaana",
+          "kaarana",
+          "kala",
+          "kata",
+          "kila",
+          "ksaama",
+          "kura",
+          "laa",
+          "la",
+          "lalita",
+          "lola",
+          "maatanga",
+          "mahaa",
+          "malla",
+          "man",
+          "manmata",
+          "mitra",
+          "mrtyu",
+          "naa",
+          "nava",
+          "paa",
+          "paara",
+          "paca",
+          "pakvaa",
+          "parama",
+          "param",
+          "prati",
+          "putra",
+          "puurva",
+          "raaja",
+          "raama",
+          "rasaa",
+          "ratna",
+          "ruci",
+          "ru",
+          "ruupaka",
+          "sama",
+          "sankara",
+          "san",
+          "sa",
+          "sidda",
+          "sitaa",
+          "spaara",
+          "staana",
+          "stavira",
+          "stuula",
+          "suta",
+          "suunya",
+          "svaadu",
+          "svaka",
+          "sva",
+          "taara",
+          "tapta",
+          "ta",
+          "tata",
+          "tejas",
+          "ti",
+          "trata",
+          "tuu",
+          "ulu",
+          "u",
+          "vaada",
+          "visva",
+          "vrsa",
+          "yaana"
+        ],
+        "zero_match_rows": [
+          1
+        ],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 2,
+          "line": 3,
+          "cisi": "H-210",
+          "inscr": "1-1",
+          "regex_original": "(.+)\\1",
+          "regex_effective": "(.+)\\1",
+          "prior_count": 0,
+          "substituted_prior_options": false,
+          "match_count": 112,
+          "first_10_matches": [
+            "aa",
+            "aasaas",
+            "acyutacyut",
+            "adamaadama",
+            "agraagra",
+            "aharahar",
+            "aksaraaksara",
+            "alpaalpa",
+            "ankaanka",
+            "anyataraanyatara"
+          ],
+          "captures": [
+            "a",
+            "aas",
+            "acyut",
+            "adama",
+            "agra",
+            "ahar",
+            "aksara",
+            "alpa",
+            "anka",
+            "anyatara",
+            "arda",
+            "arta",
+            "as",
+            "atikraanta",
+            "avada",
+            "avara",
+            "biiru",
+            "biita",
+            "buda",
+            "buu",
+            "buusana",
+            "cakita",
+            "cata",
+            "dOhitra",
+            "da",
+            "dama",
+            "daraa",
+            "darsan",
+            "deva",
+            "di",
+            "dii",
+            "diina",
+            "diiraa",
+            "divyaa",
+            "drsyaa",
+            "duHka",
+            "dur",
+            "gana",
+            "gila",
+            "gola",
+            "haa",
+            "hii",
+            "hitaa",
+            "hita",
+            "hu",
+            "iti",
+            "kaama",
+            "kaana",
+            "kaarana",
+            "kala",
+            "kata",
+            "kila",
+            "ksaama",
+            "kura",
+            "laa",
+            "la",
+            "lalita",
+            "lola",
+            "maatanga",
+            "mahaa",
+            "malla",
+            "man",
+            "manmata",
+            "mitra",
+            "mrtyu",
+            "naa",
+            "nava",
+            "paa",
+            "paara",
+            "paca",
+            "pakvaa",
+            "parama",
+            "param",
+            "prati",
+            "putra",
+            "puurva",
+            "raaja",
+            "raama",
+            "rasaa",
+            "ratna",
+            "ruci",
+            "ru",
+            "ruupaka",
+            "sama",
+            "sankara",
+            "san",
+            "sa",
+            "sidda",
+            "sitaa",
+            "spaara",
+            "staana",
+            "stavira",
+            "stuula",
+            "suta",
+            "suunya",
+            "svaadu",
+            "svaka",
+            "sva",
+            "taara",
+            "tapta",
+            "ta",
+            "tata",
+            "tejas",
+            "ti",
+            "trata",
+            "tuu",
+            "ulu",
+            "u",
+            "vaada",
+            "visva",
+            "vrsa",
+            "yaana"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "002-a-stick:",
+        "option_count": 0,
+        "options": [],
+        "zero_match_rows": [
+          1
+        ],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 1,
+          "line": 5,
+          "cisi": "Harappa",
+          "inscr": "2-1-1-1",
+          "regex_original": "(.+)ananan",
+          "regex_effective": "(.+)ananan",
+          "prior_count": 0,
+          "substituted_prior_options": false,
+          "match_count": 0,
+          "first_10_matches": [],
+          "captures": [],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "003-d-bow: ",
+        "option_count": 1,
+        "options": [
+          "da"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 4,
+          "line": 10,
+          "cisi": "H-1545",
+          "inscr": "3-3-2",
+          "regex_original": "(..?)\\1a",
+          "regex_effective": "(as|d|da|k|vr)\\1a",
+          "prior_count": 5,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "dadaa"
+          ],
+          "captures": [
+            "da"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "004-a-man:",
+        "option_count": 0,
+        "options": [],
+        "zero_match_rows": [
+          2
+        ],
+        "dead_end_resets": [
+          2
+        ],
+        "final_step": {
+          "row_index": 2,
+          "line": 13,
+          "cisi": "H-346",
+          "inscr": "4-1",
+          "regex_original": "(.+)an",
+          "regex_effective": "(a|i|u)an",
+          "prior_count": 3,
+          "substituted_prior_options": true,
+          "match_count": 0,
+          "first_10_matches": [],
+          "captures": [],
+          "reset_after_dead_end": true
+        }
+      },
+      {
+        "label": "005-i-grain:",
+        "option_count": 0,
+        "options": [],
+        "zero_match_rows": [
+          3
+        ],
+        "dead_end_resets": [
+          3
+        ],
+        "final_step": {
+          "row_index": 3,
+          "line": 17,
+          "cisi": "H-1892",
+          "inscr": "1-1-5",
+          "regex_original": "anan(.+)",
+          "regex_effective": "anan(aana|ga|i|ii|man|van|yu)",
+          "prior_count": 7,
+          "substituted_prior_options": true,
+          "match_count": 0,
+          "first_10_matches": [],
+          "captures": [],
+          "reset_after_dead_end": true
+        }
+      },
+      {
+        "label": "006-d-bow:",
+        "option_count": 0,
+        "options": [],
+        "zero_match_rows": [
+          2
+        ],
+        "dead_end_resets": [
+          2
+        ],
+        "final_step": {
+          "row_index": 2,
+          "line": 20,
+          "cisi": "Dholavira",
+          "inscr": "6-1-5",
+          "regex_original": "(.)anii",
+          "regex_effective": "(h|r)anii",
+          "prior_count": 2,
+          "substituted_prior_options": true,
+          "match_count": 0,
+          "first_10_matches": [],
+          "captures": [],
+          "reset_after_dead_end": true
+        }
+      },
+      {
+        "label": "007-t-warrior:",
+        "option_count": 0,
+        "options": [],
+        "zero_match_rows": [
+          4
+        ],
+        "dead_end_resets": [
+          4
+        ],
+        "final_step": {
+          "row_index": 4,
+          "line": 25,
+          "cisi": "M-879(L2R)",
+          "inscr": "1-5-4-7",
+          "regex_original": "anya(.+)",
+          "regex_effective": "anya(da)",
+          "prior_count": 1,
+          "substituted_prior_options": true,
+          "match_count": 0,
+          "first_10_matches": [],
+          "captures": [],
+          "reset_after_dead_end": true
+        }
+      },
+      {
+        "label": "008-s-seed:",
+        "option_count": 1,
+        "options": [
+          "s"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 3,
+          "line": 29,
+          "cisi": "B-19",
+          "inscr": ".",
+          "regex_original": "(.)am",
+          "regex_effective": "(p|s)am",
+          "prior_count": 2,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "sam"
+          ],
+          "captures": [
+            "s"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "009-n-stalk:",
+        "option_count": 1,
+        "options": [
+          "n"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 2,
+          "line": 33,
+          "cisi": ".",
+          "inscr": ".",
+          "regex_original": "aa(.)a",
+          "regex_effective": "aa(n)a",
+          "prior_count": 1,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "aana"
+          ],
+          "captures": [
+            "n"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "010-ii-long-i:",
+        "option_count": 0,
+        "options": [],
+        "zero_match_rows": [
+          1
+        ],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 1,
+          "line": 35,
+          "cisi": "M-1824",
+          "inscr": "1-1-5-5",
+          "regex_original": "anan((.+)\\2)",
+          "regex_effective": "anan((.+)\\2)",
+          "prior_count": 0,
+          "substituted_prior_options": false,
+          "match_count": 0,
+          "first_10_matches": [],
+          "captures": [],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "011-j-rain:",
+        "option_count": 0,
+        "options": [],
+        "zero_match_rows": [
+          3
+        ],
+        "dead_end_resets": [
+          3
+        ],
+        "final_step": {
+          "row_index": 3,
+          "line": 39,
+          "cisi": "H-1862",
+          "inscr": "4-4-9-11-1",
+          "regex_original": "aan(.+)na",
+          "regex_effective": "aan(da)na",
+          "prior_count": 1,
+          "substituted_prior_options": true,
+          "match_count": 0,
+          "first_10_matches": [],
+          "captures": [],
+          "reset_after_dead_end": true
+        }
+      },
+      {
+        "label": "012-r-chariot:",
+        "option_count": 0,
+        "options": [],
+        "zero_match_rows": [
+          3
+        ],
+        "dead_end_resets": [
+          3
+        ],
+        "final_step": {
+          "row_index": 3,
+          "line": 43,
+          "cisi": ".",
+          "inscr": ".",
+          "regex_original": "(.)nii",
+          "regex_effective": "(l|r)nii",
+          "prior_count": 2,
+          "substituted_prior_options": true,
+          "match_count": 0,
+          "first_10_matches": [],
+          "captures": [],
+          "reset_after_dead_end": true
+        }
+      },
+      {
+        "label": "013-r-ratharvi:",
+        "option_count": 1,
+        "options": [
+          "ra"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 3,
+          "line": 47,
+          "cisi": ".",
+          "inscr": ".",
+          "regex_original": "ii(.+)",
+          "regex_effective": "ii(a|ala|ara|ayu|ga|gana|ka|kaara|laa|ni|paa|ra|raa|taala|tu|vaa|vana|ya|yaa)",
+          "prior_count": 19,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "iira"
+          ],
+          "captures": [
+            "ra"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "014-c-four:",
+        "option_count": 0,
+        "options": [],
+        "zero_match_rows": [
+          4
+        ],
+        "dead_end_resets": [
+          4
+        ],
+        "final_step": {
+          "row_index": 4,
+          "line": 52,
+          "cisi": "M-480",
+          "inscr": "14-1-2-4-2-5",
+          "regex_original": "(.+)nai",
+          "regex_effective": "(ab|a|cak|ca|ha|kumaa|mant|pa|raast|saa|sva|tand|t|tu|vaa|vad)nai",
+          "prior_count": 16,
+          "substituted_prior_options": true,
+          "match_count": 0,
+          "first_10_matches": [],
+          "captures": [],
+          "reset_after_dead_end": true
+        }
+      },
+      {
+        "label": "015-a-horn:",
+        "option_count": 0,
+        "options": [],
+        "zero_match_rows": [
+          3
+        ],
+        "dead_end_resets": [
+          3
+        ],
+        "final_step": {
+          "row_index": 3,
+          "line": 56,
+          "cisi": ".",
+          "inscr": ".",
+          "regex_original": "(.+)rani",
+          "regex_effective": "(go|vi)rani",
+          "prior_count": 2,
+          "substituted_prior_options": true,
+          "match_count": 0,
+          "first_10_matches": [],
+          "captures": [],
+          "reset_after_dead_end": true
+        }
+      },
+      {
+        "label": "016-m-fish:",
+        "option_count": 0,
+        "options": [],
+        "zero_match_rows": [
+          3
+        ],
+        "dead_end_resets": [
+          3
+        ],
+        "final_step": {
+          "row_index": 3,
+          "line": 60,
+          "cisi": ".",
+          "inscr": ".",
+          "regex_original": "(.+)sana",
+          "regex_effective": "(ksa)sana",
+          "prior_count": 1,
+          "substituted_prior_options": true,
+          "match_count": 0,
+          "first_10_matches": [],
+          "captures": [],
+          "reset_after_dead_end": true
+        }
+      },
+      {
+        "label": "017-v-two:",
+        "option_count": 1,
+        "options": [
+          "va"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 2,
+          "line": 63,
+          "cisi": "H-292A",
+          "inscr": "17-12",
+          "regex_original": "ra(.+)",
+          "regex_effective": "ra(us|va)",
+          "prior_count": 2,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "rava"
+          ],
+          "captures": [
+            "va"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "018-r-chariotwheel:",
+        "option_count": 1,
+        "options": [
+          "r"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 2,
+          "line": 66,
+          "cisi": ".",
+          "inscr": ".",
+          "regex_original": "(.)aja",
+          "regex_effective": "(r|s)aja",
+          "prior_count": 2,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "raja"
+          ],
+          "captures": [
+            "r"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "019-b-betelleaf:",
+        "option_count": 2,
+        "options": [
+          "b",
+          "m"
+        ],
+        "zero_match_rows": [
+          1
+        ],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 2,
+          "line": 69,
+          "cisi": "M-95",
+          "inscr": "19-1-4-17",
+          "regex_original": "(.)aanavii",
+          "regex_effective": "(.)aanavii",
+          "prior_count": 0,
+          "substituted_prior_options": false,
+          "match_count": 2,
+          "first_10_matches": [
+            "baanavii",
+            "maanavii"
+          ],
+          "captures": [
+            "b",
+            "m"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "020-y-grainmerchant:",
+        "option_count": 0,
+        "options": [],
+        "zero_match_rows": [
+          3
+        ],
+        "dead_end_resets": [
+          3
+        ],
+        "final_step": {
+          "row_index": 3,
+          "line": 73,
+          "cisi": ".",
+          "inscr": ".",
+          "regex_original": "maa(.+)",
+          "regex_effective": "maa(a|ada)",
+          "prior_count": 2,
+          "substituted_prior_options": true,
+          "match_count": 0,
+          "first_10_matches": [],
+          "captures": [],
+          "reset_after_dead_end": true
+        }
+      },
+      {
+        "label": "021-a-hornedman:",
+        "option_count": 1,
+        "options": [
+          "a"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 2,
+          "line": 76,
+          "cisi": ".",
+          "inscr": ".",
+          "regex_original": "a(.)na",
+          "regex_effective": "a(a)na",
+          "prior_count": 1,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "aana"
+          ],
+          "captures": [
+            "a"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "022-n-arrow:",
+        "option_count": 0,
+        "options": [],
+        "zero_match_rows": [
+          2
+        ],
+        "dead_end_resets": [
+          2
+        ],
+        "final_step": {
+          "row_index": 2,
+          "line": 79,
+          "cisi": "M-403",
+          "inscr": ".",
+          "regex_original": "a(.)tara",
+          "regex_effective": "a(k|n|r|s)tara",
+          "prior_count": 4,
+          "substituted_prior_options": true,
+          "match_count": 0,
+          "first_10_matches": [],
+          "captures": [],
+          "reset_after_dead_end": true
+        }
+      },
+      {
+        "label": "023-as-spider:",
+        "option_count": 1,
+        "options": [
+          "as"
+        ],
+        "zero_match_rows": [
+          1
+        ],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 4,
+          "line": 84,
+          "cisi": "L-106",
+          "inscr": "23",
+          "regex_original": "(..)a",
+          "regex_effective": "(as|te)a",
+          "prior_count": 2,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "asa"
+          ],
+          "captures": [
+            "as"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "024-ama-fishroof:",
+        "option_count": 1,
+        "options": [
+          "ama"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 3,
+          "line": 88,
+          "cisi": "Allahdino",
+          "inscr": "1-24",
+          "regex_original": "(.+)",
+          "regex_effective": "(ama|nitva|nja)",
+          "prior_count": 3,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "ama"
+          ],
+          "captures": [
+            "ama"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "025-n-reed:",
+        "option_count": 0,
+        "options": [],
+        "zero_match_rows": [
+          3
+        ],
+        "dead_end_resets": [
+          3
+        ],
+        "final_step": {
+          "row_index": 3,
+          "line": 92,
+          "cisi": "H-59A",
+          "inscr": ".",
+          "regex_original": "as(.+)n",
+          "regex_effective": "as(daa|na)n",
+          "prior_count": 2,
+          "substituted_prior_options": true,
+          "match_count": 0,
+          "first_10_matches": [],
+          "captures": [],
+          "reset_after_dead_end": true
+        }
+      },
+      {
+        "label": "026-n-boat:",
+        "option_count": 0,
+        "options": [],
+        "zero_match_rows": [
+          3
+        ],
+        "dead_end_resets": [
+          3
+        ],
+        "final_step": {
+          "row_index": 3,
+          "line": 96,
+          "cisi": "Harappa",
+          "inscr": ".",
+          "regex_original": "a(.+)ca",
+          "regex_effective": "a(n|r)ca",
+          "prior_count": 2,
+          "substituted_prior_options": true,
+          "match_count": 0,
+          "first_10_matches": [],
+          "captures": [],
+          "reset_after_dead_end": true
+        }
+      },
+      {
+        "label": "027-t-rake:",
+        "option_count": 1,
+        "options": [
+          "t"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 2,
+          "line": 99,
+          "cisi": "L-145",
+          "inscr": ".",
+          "regex_original": "asva(.)ara",
+          "regex_effective": "asva(j|o|s|t)ara",
+          "prior_count": 4,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "asvatara"
+          ],
+          "captures": [
+            "t"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "028-s-ladder:",
+        "option_count": 1,
+        "options": [
+          "sa"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 3,
+          "line": 103,
+          "cisi": "H-2585",
+          "inscr": ".",
+          "regex_original": "(..?)ni",
+          "regex_effective": "(a|as|da|hu|sa|ti|u)ni",
+          "prior_count": 7,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "sani"
+          ],
+          "captures": [
+            "sa"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "029-k-dice:",
+        "option_count": 1,
+        "options": [
+          "ka"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 2,
+          "line": 106,
+          "cisi": "M-176",
+          "inscr": ".",
+          "regex_original": "(..?)m",
+          "regex_effective": "(ka|t)m",
+          "prior_count": 2,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "kam"
+          ],
+          "captures": [
+            "ka"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "030-a-curve:",
+        "option_count": 1,
+        "options": [
+          "aa"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 3,
+          "line": 110,
+          "cisi": "Nuhato",
+          "inscr": ".",
+          "regex_original": "s(.)na",
+          "regex_effective": "s(aa|ra)na",
+          "prior_count": 2,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "saana"
+          ],
+          "captures": [
+            "aa"
+          ],
+          "reset_after_dead_end": false
+        }
+      },
+      {
+        "label": "031-a-curvebold:",
+        "option_count": 0,
+        "options": [],
+        "zero_match_rows": [
+          2
+        ],
+        "dead_end_resets": [
+          2
+        ],
+        "final_step": {
+          "row_index": 2,
+          "line": 113,
+          "cisi": "H-1903",
+          "inscr": ".",
+          "regex_original": "am(..)n",
+          "regex_effective": "am(O|aa|a|an|ar|e|ii|i|is|lo|o|ro|tO|ta|te|ug|uj|um|u|un|us|uu|va|ye|yo)n",
+          "prior_count": 25,
+          "substituted_prior_options": true,
+          "match_count": 0,
+          "first_10_matches": [],
+          "captures": [],
+          "reset_after_dead_end": true
+        }
+      },
+      {
+        "label": "032-a-curvedouble:",
+        "option_count": 1,
+        "options": [
+          "a"
+        ],
+        "zero_match_rows": [],
+        "dead_end_resets": [],
+        "final_step": {
+          "row_index": 2,
+          "line": 116,
+          "cisi": "M-1137",
+          "inscr": ".",
+          "regex_original": "rav(.+)na",
+          "regex_effective": "rav(aa|a|astra|i|para|ta|vi|ya)na",
+          "prior_count": 8,
+          "substituted_prior_options": true,
+          "match_count": 1,
+          "first_10_matches": [
+            "ravana"
+          ],
+          "captures": [
+            "a"
+          ],
+          "reset_after_dead_end": false
+        }
+      }
+    ]
+  },
+  "row_shuffle_diagnostic": [
+    {
+      "seed": 0,
+      "stats": {
+        "rows": 83,
+        "zero_match_rows": 2,
+        "dead_end_resets": 1,
+        "blocks": 32,
+        "final_singletons": 30,
+        "final_multi": 1,
+        "final_zero": 1,
+        "max_final_options": 2
+      },
+      "changed_blocks": [
+        "030-a-curve:"
+      ]
+    },
+    {
+      "seed": 1,
+      "stats": {
+        "rows": 83,
+        "rows_without_substitutable_group": 1,
+        "dead_end_resets": 1,
+        "zero_match_rows": 1,
+        "blocks": 32,
+        "final_singletons": 30,
+        "final_multi": 2,
+        "final_zero": 0,
+        "max_final_options": 75
+      },
+      "changed_blocks": [
+        "023-as-spider:"
+      ]
+    },
+    {
+      "seed": 2,
+      "stats": {
+        "rows": 83,
+        "rows_without_substitutable_group": 1,
+        "dead_end_resets": 1,
+        "zero_match_rows": 1,
+        "blocks": 32,
+        "final_singletons": 30,
+        "final_multi": 1,
+        "final_zero": 1,
+        "max_final_options": 2
+      },
+      "changed_blocks": [
+        "023-as-spider:"
+      ]
+    }
+  ]
+}
