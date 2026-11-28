@@ -1,0 +1,128 @@
+{
+  "claim": "L3-0003",
+  "preregistered": true,
+  "inputs_sha256": {
+    "yajnadevam/xlits.csv": "9beba97345ded4ccc17aa5a184f29473f24bcac3f8db713b7e6696ad5ce03825",
+    "yajnadevam/inscriptions.csv": "b8dcb325a2e2cd3cde12ac12e7a418b0348e45713c9ee28aad81b645d2ac5ee4",
+    "corpus/indus_website_real_corpus.csv": "7258075509684e008aea3d9726417de86a135c1a4325e2e633e0cb98598392c8",
+    "splits/v1/train.jsonl": "a3f48438296033f32f117b4398de91dcedd6c2bd2a6a955b9adf6ebb9476ccb2",
+    "splits/v1/test.jsonl": "1c2637e229fef91359b4f942b3acf772cc98c0057844a33e279e4b43cbc162b9",
+    "splits/v2/train.jsonl": "58a96555ee35b581878e5357d6eae8dcda82650daf80a997aff97d159c544d4a",
+    "splits/v2/test.jsonl": "8afe200b653da9e0863ad53e1d5dad008b6242a3a3ddb347ae28b0e3f91922f4"
+  },
+  "mapping": {
+    "rows": 716,
+    "direct_entries": 682,
+    "composite_entries": 33,
+    "distinct_resolved_values": 128,
+    "resolved_collapse_rate": 0.820979020979021
+  },
+  "splits": {
+    "v1": {
+      "alignment": {
+        "test_records": 814,
+        "joined_records": 754,
+        "join_rate": 0.9262899262899262,
+        "id_supported": 749,
+        "cisi_supported": 0,
+        "site_seq_supported": 5,
+        "id_or_cisi_support_rate": 0.9201474201474201,
+        "missing_records": 0,
+        "ambiguous_records": 120,
+        "conflict_records": 0,
+        "conflict_rate": 0.0,
+        "inferred_orientations": 4,
+        "joined_tokens": 3128,
+        "exact_sequence_match_rate": 1.0
+      },
+      "mapping_coverage": 0.9997058823529412,
+      "covered_tokens": 3399,
+      "total_tokens": 3400,
+      "prediction": {
+        "tokens": 3400,
+        "baseline_value_accuracy": 0.23705882352941177,
+        "candidate_value_accuracy": 0.17941176470588235,
+        "value_gain": -0.05764705882352941,
+        "value_ci95": [
+          -0.07265446224256293,
+          -0.04421364985163205
+        ],
+        "baseline_sign_accuracy": 0.1738235294117647,
+        "candidate_sign_accuracy": 0.11823529411764706,
+        "sign_gain": -0.05558823529411765,
+        "sign_ci95": [
+          -0.0692528735632184,
+          -0.043243243243243246
+        ],
+        "alpha": 0.001,
+        "bootstrap_seed": 260417853,
+        "bootstrap_B": 2000
+      },
+      "reproducibility": {
+        "rows_with_published_transliteration": 703,
+        "exact_normalized_matches": 1,
+        "exact_normalized_match_rate": 0.001422475106685633
+      }
+    },
+    "v2": {
+      "alignment": {
+        "test_records": 1126,
+        "joined_records": 1047,
+        "join_rate": 0.9298401420959147,
+        "id_supported": 1046,
+        "cisi_supported": 0,
+        "site_seq_supported": 1,
+        "id_or_cisi_support_rate": 0.9289520426287744,
+        "missing_records": 0,
+        "ambiguous_records": 158,
+        "conflict_records": 0,
+        "conflict_rate": 0.0,
+        "inferred_orientations": 13,
+        "joined_tokens": 5073,
+        "exact_sequence_match_rate": 1.0
+      },
+      "mapping_coverage": 1.0,
+      "covered_tokens": 5625,
+      "total_tokens": 5625,
+      "prediction": {
+        "tokens": 5625,
+        "baseline_value_accuracy": 0.2584888888888889,
+        "candidate_value_accuracy": 0.1872,
+        "value_gain": -0.07128888888888889,
+        "value_ci95": [
+          -0.08232189973614776,
+          -0.060547219770520744
+        ],
+        "baseline_sign_accuracy": 0.19786666666666666,
+        "candidate_sign_accuracy": 0.12106666666666667,
+        "sign_gain": -0.0768,
+        "sign_ci95": [
+          -0.08625626342161775,
+          -0.06757239899892742
+        ],
+        "alpha": 0.001,
+        "bootstrap_seed": 260417853,
+        "bootstrap_B": 2000
+      },
+      "reproducibility": {
+        "rows_with_published_transliteration": 1042,
+        "exact_normalized_matches": 3,
+        "exact_normalized_match_rate": 0.0028790786948176585
+      }
+    }
+  },
+  "gates": {
+    "v1": {
+      "alignment": true,
+      "mapping_coverage": true,
+      "predictive_gain": false
+    },
+    "v2": {
+      "alignment": true,
+      "mapping_coverage": true,
+      "predictive_gain": false
+    }
+  },
+  "overall_pass": false,
+  "interpretation": "Diagnostic only: the published key may have been derived on the full corpus; a pass would not independently validate the decipherment."
+}
