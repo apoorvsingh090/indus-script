@@ -1,7 +1,8 @@
 # L3-0001 — Yajnadevam published mapping vs held-out splits
 
 **Status:** under skeptic review; preregistered before the first accepted run.
-The result is **FAIL / INDETERMINATE**, not a decipherment verdict.
+The corrected result is **FAIL** for the mapped-bigram use, not a decipherment
+verdict.
 
 ## Question
 
@@ -43,18 +44,18 @@ transliterations are reported but do not gate.
 
 ## Result
 
-- **v1:** alignment 36.9% (100% exact among joined); coverage 98.35%;
+- **v1:** alignment 91.77% (100% exact among joined); coverage 98.35%;
   mapped-value accuracy 0.2371 baseline vs 0.1794 candidate; gain -0.0576,
   95% CI [-0.0715, -0.0429].
-- **v2:** alignment 26.5% (100% exact among joined); coverage 97.12%;
+- **v2:** alignment 92.10% (100% exact among joined); coverage 97.12%;
   mapped-value accuracy 0.2585 baseline vs 0.1876 candidate; gain -0.0709,
   95% CI [-0.0820, -0.0606].
 
-The alignment gate fails on both splits, so cross-scheme validity is not
-established for most test records. Independently, the mapped-bigram candidate
+The corrected alignment gate passes on both splits. The mapped-bigram candidate
 underperforms the identity-sign baseline by a wide, bootstrap-negative margin.
-The direct map also rarely reproduces the published transliteration string
-exactly after the preregistered normalization (1/299 and 3/297 rows).
+The direct map rarely reproduces the curated transliteration string exactly
+(1/702 and 3/1034), but code inspection shows `sanskrit` is a separate curated
+field, not the direct output of `xlits.csv`; that comparison is descriptive only.
 
 ## Interpretation limit
 

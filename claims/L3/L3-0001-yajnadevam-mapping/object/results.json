@@ -19,13 +19,13 @@
     "v1": {
       "alignment": {
         "test_records": 814,
-        "joined_records": 300,
-        "join_rate": 0.36855036855036855,
-        "missing_records": 514,
+        "joined_records": 747,
+        "join_rate": 0.9176904176904177,
+        "missing_records": 67,
         "ambiguous_records": 0,
         "unparseable_candidate_rows": 14,
-        "duplicate_matches_collapsed": 2,
-        "joined_tokens": 1107,
+        "duplicate_matches_collapsed": 3,
+        "joined_tokens": 3114,
         "exact_sequence_match_rate": 1.0
       },
       "mapping_coverage": 0.9835294117647059,
@@ -52,21 +52,21 @@
         "bootstrap_B": 2000
       },
       "reproducibility": {
-        "rows_with_published_transliteration": 299,
+        "rows_with_published_transliteration": 702,
         "exact_normalized_matches": 1,
-        "exact_normalized_match_rate": 0.0033444816053511705
+        "exact_normalized_match_rate": 0.0014245014245014246
       }
     },
     "v2": {
       "alignment": {
         "test_records": 1126,
-        "joined_records": 298,
-        "join_rate": 0.26465364120781526,
-        "missing_records": 828,
+        "joined_records": 1037,
+        "join_rate": 0.9209591474245116,
+        "missing_records": 89,
         "ambiguous_records": 0,
         "unparseable_candidate_rows": 60,
-        "duplicate_matches_collapsed": 6,
-        "joined_tokens": 1048,
+        "duplicate_matches_collapsed": 7,
+        "joined_tokens": 5062,
         "exact_sequence_match_rate": 1.0
       },
       "mapping_coverage": 0.9712,
@@ -93,20 +93,20 @@
         "bootstrap_B": 2000
       },
       "reproducibility": {
-        "rows_with_published_transliteration": 297,
+        "rows_with_published_transliteration": 1034,
         "exact_normalized_matches": 3,
-        "exact_normalized_match_rate": 0.010101010101010102
+        "exact_normalized_match_rate": 0.0029013539651837525
       }
     }
   },
   "gates": {
     "v1": {
-      "alignment": false,
+      "alignment": true,
       "mapping_coverage": true,
       "predictive_gain": false
     },
     "v2": {
-      "alignment": false,
+      "alignment": true,
       "mapping_coverage": false,
       "predictive_gain": false
     }
