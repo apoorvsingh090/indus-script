@@ -1,6 +1,6 @@
 # L3-0003 — Yajnadevam canonical-composite map
 
-**Status:** under skeptic review; preregistered before the first scored run.
+**Status:** verified negative (2/2 clean independent skeptic reproductions).
 The result is **FAIL** for the canonical-composite mapped-bigram use.
 
 ## Question
