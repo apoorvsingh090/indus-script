@@ -1,0 +1,119 @@
+{
+  "v1": {
+    "checked": 703,
+    "exact_normalized_matches": 1,
+    "casefold_normalized_matches": 1,
+    "mean_sequence_similarity": 0.294446530831668,
+    "examples": [
+      {
+        "id": "170.1",
+        "mechanical": "ma-an-ca",
+        "curated": "cAnam"
+      },
+      {
+        "id": "173.1",
+        "mechanical": "ma-sa",
+        "curated": "ref:28.1"
+      },
+      {
+        "id": "176.1",
+        "mechanical": "ama-ja",
+        "curated": "jAm"
+      },
+      {
+        "id": "181.1",
+        "mechanical": "an-aa",
+        "curated": "ref:26.1"
+      },
+      {
+        "id": "198.1",
+        "mechanical": "an-aa-m-ma-ka",
+        "curated": "kam mAna"
+      },
+      {
+        "id": "199.1",
+        "mechanical": "na-ma-ma-as-ma-ka",
+        "curated": "kaMsa-mammana"
+      },
+      {
+        "id": "205.1",
+        "mechanical": "an-ja-sa",
+        "curated": "sajjana"
+      },
+      {
+        "id": "217.1",
+        "mechanical": "aa-an-ma-ma",
+        "curated": "mamAna"
+      },
+      {
+        "id": "220.1",
+        "mechanical": "i-y-pa-ma",
+        "curated": "sam-payI"
+      },
+      {
+        "id": "222.3",
+        "mechanical": "an-ca",
+        "curated": "ref:198.2"
+      }
+    ]
+  },
+  "v2": {
+    "checked": 1042,
+    "exact_normalized_matches": 1,
+    "casefold_normalized_matches": 3,
+    "mean_sequence_similarity": 0.3505326729182774,
+    "examples": [
+      {
+        "id": "2155.1",
+        "mechanical": "an-pa",
+        "curated": "ref:1489.1"
+      },
+      {
+        "id": "2159.1",
+        "mechanical": "pa-u",
+        "curated": "upa"
+      },
+      {
+        "id": "2162.1",
+        "mechanical": "an-aa-s",
+        "curated": "ref:157.1"
+      },
+      {
+        "id": "2178.1",
+        "mechanical": "na-ja-an-ma-ta-va-ra",
+        "curated": "ravata-maYjana"
+      },
+      {
+        "id": "2179.1",
+        "mechanical": "ya-sa-va-ra",
+        "curated": "ravasya"
+      },
+      {
+        "id": "2181.1",
+        "mechanical": "ma-as-ama",
+        "curated": "ref:472.1"
+      },
+      {
+        "id": "2183.1",
+        "mechanical": "ma-va",
+        "curated": "ref:80.1"
+      },
+      {
+        "id": "2184.1",
+        "mechanical": "i-an-nan",
+        "curated": "nanA-niH"
+      },
+      {
+        "id": "2185.1",
+        "mechanical": "asi-an-ama",
+        "curated": "A-manasi"
+      },
+      {
+        "id": "2188.1",
+        "mechanical": "nmna-va-ra",
+        "curated": "ref:1906.1"
+      }
+    ]
+  },
+  "note": "Post-hoc diagnostic only; curated sanskrit is a separate SLP1 field and may include sandhi/manual edits."
+}

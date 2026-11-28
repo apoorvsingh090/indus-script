@@ -34,6 +34,18 @@ The mapped-bigram experiment remains a valid test of one specific use: treating
 the direct/fallback map as a fixed representation. It does not test Yajnadevam's
 full transliteration or derivation pipeline.
 
+## Post-hoc diagnostic
+
+`how-we-built-it/audit_pipeline.py` ports the canonical resolution and `xlitize`
+default-vowel/order logic. On the aligned rows with curated transliterations:
+
+- v1: 1/703 exact normalized matches; mean sequence similarity 0.294.
+- v2: 1/1042 exact normalized matches; mean sequence similarity 0.351.
+
+The mechanical output is therefore not the curated `sanskrit` field. This is
+consistent with the code path: curated SLP1 is stored separately and may be
+rendered with optional sandhi.
+
 ## Next experiment
 
 Implement `mkregex()` and `xlitize()` faithfully, compare their mechanical output
