@@ -18,3 +18,11 @@ orientation conventions: `lipi` R/L rows must be reversed to match the
 repository's corrected order. The alignment rule was corrected and the
 bootstrap seed changed to `260417851`. No result from the invalid run is retained
 in `object/`.
+
+## Amendment 2 (code bug fix)
+
+The alignment comparison formatted CSV codes as `G033` while split records use
+`G33`. This biased the joined subset toward signs without leading zeroes. The
+comparison now normalizes through integer codes (`G33`). Alignment and
+reproducibility fields from the prior run are invalid; predictive fields are
+unaffected because they use the split records and mapping directly.

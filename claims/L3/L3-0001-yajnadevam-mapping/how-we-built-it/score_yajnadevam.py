@@ -143,7 +143,7 @@ def align(records, lipi):
             if codes is None:
                 unparseable += 1
                 continue
-            if [f"G{code}" for code in codes] == rec["signs"]:
+            if [f"G{int(code)}" for code in codes] == rec["signs"]:
                 matches.append(row)
         if len(matches) == 1:
             joined[rec["id"]] = matches[0]
